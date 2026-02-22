@@ -1,0 +1,366 @@
+/* font imports*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif
+}
+
+:root {
+  --dark-blue: #11101d;
+  --accent: #e02424;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 320px;
+  background-color: #161427;
+}
+
+.socials {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  gap: 10px;
+}
+
+.social-icon {
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+}
+
+.social-icon:active {
+  transform: scale(1.2);
+}
+
+.version-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  margin-bottom: 15px;
+
+}
+
+.version-details span {
+  padding: 1px 7px 1px 7px;
+  border-radius: 5px;
+  fill: transparent;
+  cursor: default;
+  transition: all 0.2s ease;
+}
+
+.panel {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 320px;
+  background-color: #1d1a35;
+}
+
+.panel .logo-details {
+  height: 60px;
+  width: 100%;
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  z-index: 3;
+  margin-bottom: 25px;
+}
+
+.panel .logo-image {
+  width: 23%;
+  height: auto;
+  margin-right: 10px;
+  padding-left: 10px;
+  font-size: 30px;
+  color: #fff;
+  min-width: 20px;
+  text-align: center;
+  line-height: 10%;
+  z-index: 3;
+  transition: all 0.1s ease;
+}
+
+.panel .logo-image:hover {
+  transform: scale(1.05);
+}
+
+.panel .logo-image:active {
+  transform: scale(1.1);
+}
+
+.panel .logo-name {
+  font-weight: 600;
+  color: #fff;
+  font-size: 15px;
+  z-index: 3;
+  text-align: left;
+}
+
+.panel .nav-links {
+  height: auto;
+  padding: 0 0 0px 0;
+  overflow: auto;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.panel .nav-links li {
+  position: relative;
+  list-style: none;
+  transition: all 0.4s ease;
+}
+
+.panel .nav-links li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Toggle switch */
+.switch-container {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 0 10px 0;
+  gap: 10px;
+}
+
+.switch-container span {
+  width: auto;
+  white-space: nowrap;
+  color: #fff;
+}
+
+.left-span {
+  text-align: end;
+}
+
+.toggle-switch {
+  background-color: #d2d2d2;
+  width: 60px;
+  height: 30px;
+  border-radius: 200px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.toggle-switch::before {
+  position: absolute;
+  content: '';
+  background-color: #fff;
+  width: 26px;
+  height: 26px;
+  border-radius: 200px;
+  margin: 2px;
+  transition: all 0.3s ease;
+}
+
+input:checked+.toggle-switch {
+  background-color: #7045ff;
+}
+
+input:checked+.toggle-switch::before {
+  transform: translateX(30px)
+}
+
+.switch-container input {
+  display: none;
+}
+
+/* Button container (replaces toggle switch) */
+.button-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 20px 5px 20px;
+  gap: 8px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  background-color: #c41e1e;
+  transform: scale(1.02);
+}
+
+.action-btn:active {
+  transform: scale(0.98);
+}
+
+.action-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.status-msg {
+  color: #aaa;
+  font-size: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.status-msg.success {
+  color: #4caf50;
+}
+
+.status-msg.error {
+  color: #f44336;
+}
+
+/* Column config section */
+.config-section {
+  padding: 0 15px 10px 15px;
+}
+
+.config-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  transition: background 0.2s ease;
+}
+
+.config-header:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.chevron {
+  transition: transform 0.3s ease;
+}
+
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+.config-body {
+  padding-top: 8px;
+}
+
+.preset-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #ccc;
+  font-size: 12px;
+}
+
+.preset-row label {
+  white-space: nowrap;
+}
+
+.preset-row select {
+  flex: 1;
+  background: #161427;
+  color: #fff;
+  border: 1px solid #3d3a55;
+  border-radius: 4px;
+  padding: 3px 6px;
+  font-size: 12px;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+}
+
+.column-list {
+  max-height: 200px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.column-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  padding: 3px 0;
+}
+
+.column-row input[type="checkbox"] {
+  accent-color: #7045ff;
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.col-label {
+  color: #aaa;
+  font-size: 11px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.col-name-input {
+  width: 100%;
+  margin-left: 20px;
+  background: #161427;
+  color: #fff;
+  border: 1px solid #3d3a55;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+  transition: opacity 0.2s ease;
+}
+
+.col-name-input:disabled {
+  opacity: 0.35;
+}
+
+.col-name-input:focus {
+  border-color: #7045ff;
+}

@@ -1,0 +1,43 @@
+{
+    "manifest_version": 3,
+    "name": "Export Carleton University Co-op Applications",
+    "short_name": "Export CU Co-op Applications",
+    "version": "1.0.1",
+    "description": "Export your Carleton Co-op applications as a CSV file",
+    "icons": {
+        "48": "img/icon48.png",
+        "128": "img/icon.png"
+    },
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "action": {
+        "default_title": "Export Carleton Co-op Applications",
+        "default_icon": "img/icon48.png",
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://mysuccess.carleton.ca/myAccount/co-op/applications.htm*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "*.html",
+                "img/*"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}
